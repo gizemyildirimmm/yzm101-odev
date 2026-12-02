@@ -1,8 +1,8 @@
 
 # YZM101 - Ödev: Algoritma ve Dokümantasyon
 
-Öğrenci Adı Soyadı: Şerife Gizem YILDIRIM
-Öğrenci Numarası: 260411905
+Öğrenci Adı Soyadı:
+Öğrenci Numarası:
 Seçilen Senaryo: Senaryo B - Öğrenci Not Değerlendirme
 
 ## 1. Problem Tanımı ve Süreç
